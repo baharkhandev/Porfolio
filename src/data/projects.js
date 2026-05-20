@@ -1,4 +1,9 @@
 
+import coyooteAppBanner from '../Assets/coyoote_app_banner.png';
+import dlcStockMartBanner from '../Assets/dlc_stock_mart.png';
+import ovationAppBanner from '../Assets/ovation_app_banner.png';
+import walkingHeroesApp from '../Assets/walking_heroes_app.png';
+
 // export const projects = [
 //   {
 //     title: 'Boyia Currency',
@@ -103,10 +108,10 @@
 //     ],
 //   },
 // ];
-export const projects = [
+export const projectData = [
   {
     title: 'Walking Heroes Merchant App',
-    period: '2025',
+    
     bullets: [
       'Enables merchants to manage and validate digital vouchers.',
       'Allows instant QR code scanning for secure voucher redemption.',
@@ -114,6 +119,8 @@ export const projects = [
       'Tracks real-time voucher transactions and redemption history.',
       'Built with Flutter and Riverpod for scalable state management.',
     ],
+    bannerUrl: walkingHeroesApp,
+    // bannerUrl: "/src/assets/images/project-banners/walking-heroes-merchant.png",
     links: {
       github: null,
       android: 'https://play.google.com/store/apps/details?id=com.walkingheroes.merchant&pcampaignid=web_share',
@@ -132,7 +139,7 @@ export const projects = [
   },
   {
     title: 'Ovation App',
-    period: '2025',
+    
     bullets: [
       'Dynamic social video platform for music lovers and performers.',
       'Users can upload, discover, and engage with short-form performance videos.',
@@ -140,6 +147,8 @@ export const projects = [
       'Integrated secure token-based authentication and session handling.',
       'Built using Flutter with Riverpod for scalable state management and optimized performance.',
     ],
+    bannerUrl: ovationAppBanner,
+    // bannerUrl: "/src/assets/images/project-banners/ovation.png",
     links: {
       github: null,
       android: 'https://play.google.com/store/apps/details?id=com.ovation.app&pcampaignid=web_share',
@@ -156,34 +165,36 @@ export const projects = [
       'Play Store Deployment',
     ],
   },
-  {
-    title: 'Boyia Currency',
-    period: 'OCT 2025 – NOV 2025',
-    bullets: [
-      'Educational Flutter app for students aged 12–17 using virtual Student Currency.',
-      'Enabled secure send & receive of student currency between users.',
-      'Implemented student-focused product purchases via virtual currency.',
-      'Used Riverpod for efficient and scalable state management.',
-      'Applied strong token-based security & session management.',
-    ],
-    links: {
-      github: null,
-      android: 'https://play.google.com/store/apps/details?id=com.boyia.boyiaapp&hl=en',
-      ios: null,
-    },
-    tags: [
-      'Dart',
-      'Flutter',
-      'Riverpod',
-      'State Management',
-      'Responsive Design',
-      'Token Management',
-      'Play Store Deployment',
-    ],
-  },
+  // {
+  //   title: 'Boyia Currency',
+    
+  //   bullets: [
+  //     'Educational Flutter app for students aged 12–17 using virtual Student Currency.',
+  //     'Enabled secure send & receive of student currency between users.',
+  //     'Implemented student-focused product purchases via virtual currency.',
+  //     'Used Riverpod for efficient and scalable state management.',
+  //     'Applied strong token-based security & session management.',
+  //   ],
+  //   bannerUrl:  flutterBanner,
+  //   //bannerUrl: "/src/assets/images/project-banners/boyia-currency.png",
+  //   links: {
+  //     github: null,
+  //     android: 'https://play.google.com/store/apps/details?id=com.boyia.boyiaapp&hl=en',
+  //     ios: null,
+  //   },
+  //   tags: [
+  //     'Dart',
+  //     'Flutter',
+  //     'Riverpod',
+  //     'State Management',
+  //     'Responsive Design',
+  //     'Token Management',
+  //     'Play Store Deployment',
+  //   ],
+  // },
   {
     title: 'Coyoote',
-    period: 'OCT 2025 – DEC 2025',
+     
     bullets: [
       'Social media–style math learning platform for students and teachers.',
       'Implemented class-based & global feed with posts, comments, likes, and interactions.',
@@ -191,6 +202,8 @@ export const projects = [
       'Developed gamification features including daily challenges, points & leaderboard.',
       'Integrated AI-powered Math Tutor for step-by-step problem solving.',
     ],
+    bannerUrl: coyooteAppBanner,
+    // bannerUrl: "/src/assets/images/project-banners/coyoote.png",
     links: {
       github: null,
       android: "https://drive.google.com/drive/folders/1lnRt_GAJEKkEA3qSk9KwwuEVJjWgauea",
@@ -208,13 +221,15 @@ export const projects = [
   },
   {
     title: 'DLC MARTBD PLC',
-    period: 'June 2025 – July 2025',
+     
     bullets: [
       'Implemented authentication, sign-out, and stepper navigation.',
       'Designed user dashboards with offers, deposits, withdrawals, and stock management.',
       'Added product variations, buying/selling, referral tracking, and profile updates.',
       'Integrated homepage slider and optimized checkout for smooth user interactions.',
     ],
+    bannerUrl: dlcStockMartBanner,
+    // bannerUrl: "/src/assets/images/project-banners/dlc-martbd.png",
     links: {
       github: null,
       android: 'https://play.google.com/store/apps/details?id=com.linkuptechbd.dlcmart&pcampaignid=web_share',
@@ -232,3 +247,6 @@ export const projects = [
     ],
   },
 ];
+
+// Legacy export for backward compatibility
+export const projects = projectData;
