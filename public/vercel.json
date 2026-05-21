@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://baharkhan.pro.bd/$1",
+      "permanent": true
+    }
+  ]
+}
