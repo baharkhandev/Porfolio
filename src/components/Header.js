@@ -53,9 +53,10 @@ const Header = () => {
             <li><a className="hover:text-primary transition-colors" href="#certifications" onClick={() => scrollToSection('certifications')}>Certifications</a></li>
             <li><a className="hover:text-primary transition-colors" href="#contact" onClick={() => scrollToSection('contact')}>Contact</a></li>
             <li>
-              <a 
-                href="https://drive.google.com/file/d/1zlxiJk7lo1SoyCnBJqIoqPM2jnjBUqhM/view?usp=sharing" 
-                download="Resume.pdf" 
+              <a
+                href="https://drive.google.com/drive/folders/1P-GxDB8efp_CTR-kSFsk5iASh9tzorl0?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex h-9 items-center rounded-md border border-border px-3 text-sm hover:bg-accent hover:text-accent-foreground transition-colors"
               >
                 Resume
@@ -83,9 +84,10 @@ const Header = () => {
               <li><a className="block hover:text-primary" href="#certifications" onClick={() => scrollToSection('certifications')}>Certifications</a></li>
               <li><a className="block hover:text-primary" href="#contact" onClick={() => scrollToSection('contact')}>Contact</a></li>
               <li>
-                <a 
-                  href="https://drive.google.com/file/d/15Aho4cor0yqXlihwrqe4vWl-wFCGvgo2/view?usp=sharing" 
-                  download="Resume.pdf" 
+                <a
+                  href="https://drive.google.com/drive/folders/1P-GxDB8efp_CTR-kSFsk5iASh9tzorl0?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex h-9 items-center rounded-md border border-border px-3 text-sm hover:bg-accent hover:text-accent-foreground transition-colors"
                 >
                   Resume

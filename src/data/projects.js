@@ -1,4 +1,4 @@
-
+import payparoApp from '../Assets/payparo.png';
 import coyooteAppBanner from '../Assets/coyoote_app_banner.png';
 import dlcStockMartBanner from '../Assets/dlc_stock_mart.png';
 import ovationAppBanner from '../Assets/ovation_app_banner.png';
@@ -110,8 +110,37 @@ import walkingHeroesApp from '../Assets/walking_heroes_app.png';
 // ];
 export const projectData = [
   {
+    title: 'PayParo',
+    bullets: [
+      'Secure digital payment and escrow platform for managing online transactions.',
+      'Implemented escrow transaction flows for creating, managing, and tracking payments.',
+      'Integrated REST APIs for authentication, transactions, and secure data communication.',
+      'Implemented token-based authentication and session management for secure user access.',
+      'Built responsive Flutter interfaces with scalable state management and optimized performance.',
+    ],
+    bannerUrl: payparoApp, // Replace with imported image when available
+    // bannerUrl: "/src/assets/images/project-banners/payparo.png",
+    links: {
+      github: null,
+      android: 'https://play.google.com/store/apps/details?id=com.payparo&pcampaignid=web_share',
+      ios: null,
+    },
+    tags: [
+      'Dart',
+      'Flutter',
+      'Riverpod',
+      'REST API',
+      'Token Management',
+      'Escrow Payment',
+      'Transaction Management',
+      'Responsive Design',
+      'Play Store Deployment',
+    ],
+  },
+
+  {
     title: 'Walking Heroes Merchant App',
-    
+
     bullets: [
       'Enables merchants to manage and validate digital vouchers.',
       'Allows instant QR code scanning for secure voucher redemption.',
@@ -139,7 +168,7 @@ export const projectData = [
   },
   {
     title: 'Ovation App',
-    
+
     bullets: [
       'Dynamic social video platform for music lovers and performers.',
       'Users can upload, discover, and engage with short-form performance videos.',
@@ -152,7 +181,7 @@ export const projectData = [
     links: {
       github: null,
       android: 'https://play.google.com/store/apps/details?id=com.ovation.app&pcampaignid=web_share',
-      ios: null,
+      ios: 'https://apps.apple.com/us/app/ovation-app-inc/id6764402338',
     },
     tags: [
       'Dart',
@@ -165,9 +194,10 @@ export const projectData = [
       'Play Store Deployment',
     ],
   },
+
   // {
   //   title: 'Boyia Currency',
-    
+
   //   bullets: [
   //     'Educational Flutter app for students aged 12–17 using virtual Student Currency.',
   //     'Enabled secure send & receive of student currency between users.',
@@ -194,7 +224,7 @@ export const projectData = [
   // },
   {
     title: 'Coyoote',
-     
+
     bullets: [
       'Social media–style math learning platform for students and teachers.',
       'Implemented class-based & global feed with posts, comments, likes, and interactions.',
@@ -221,7 +251,7 @@ export const projectData = [
   },
   {
     title: 'DLC MARTBD PLC',
-     
+
     bullets: [
       'Implemented authentication, sign-out, and stepper navigation.',
       'Designed user dashboards with offers, deposits, withdrawals, and stock management.',
