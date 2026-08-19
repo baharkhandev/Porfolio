@@ -236,7 +236,7 @@ export const projectData = [
     // bannerUrl: "/src/assets/images/project-banners/coyoote.png",
     links: {
       github: null,
-      android: "https://drive.google.com/drive/folders/1lnRt_GAJEKkEA3qSk9KwwuEVJjWgauea",
+      android: 'https://play.google.com/store/apps/details?id=com.coyoote.app&pcampaignid=web_share',
       ios: "https://apps.apple.com/us/app/coyoote/id6765964373",
     },
     tags: [
@@ -246,6 +246,7 @@ export const projectData = [
       'Real-time Messaging',
       'AI Integration',
       'Responsive Design',
+      'Play Store Deployment',
       'App Store Deployment',
     ],
   },
