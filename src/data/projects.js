@@ -110,6 +110,34 @@ import walkingHeroesApp from '../Assets/walking_heroes_app.png';
 // ];
 export const projectData = [
   {
+    title: 'Coyoote',
+
+    bullets: [
+      'Social media–style math learning platform for students and teachers.',
+      'Implemented class-based & global feed with posts, comments, likes, and interactions.',
+      'Built real-time messaging and teacher–student interactive class system.',
+      'Developed gamification features including daily challenges, points & leaderboard.',
+      'Integrated AI-powered Math Tutor for step-by-step problem solving.',
+    ],
+    bannerUrl: coyooteAppBanner,
+    // bannerUrl: "/src/assets/images/project-banners/coyoote.png",
+    links: {
+      github: null,
+      android: 'https://play.google.com/store/apps/details?id=com.coyoote.app&pcampaignid=web_share',
+      ios: "https://apps.apple.com/us/app/coyoote/id6765964373",
+    },
+    tags: [
+      'Dart',
+      'Flutter',
+      'Provider',
+      'Real-time Messaging',
+      'AI Integration',
+      'Responsive Design',
+      'Play Store Deployment',
+      'App Store Deployment',
+    ],
+  },
+  {
     title: 'PayParo',
     bullets: [
       'Secure digital payment and escrow platform for managing online transactions.',
@@ -137,33 +165,31 @@ export const projectData = [
       'Play Store Deployment',
     ],
   },
-
   {
-    title: 'Walking Heroes Merchant App',
+    title: 'DLC MARTBD PLC',
 
     bullets: [
-      'Enables merchants to manage and validate digital vouchers.',
-      'Allows instant QR code scanning for secure voucher redemption.',
-      'Uses company-based access with unique keys for employee login.',
-      'Tracks real-time voucher transactions and redemption history.',
-      'Built with Flutter and Riverpod for scalable state management.',
+      'Implemented authentication, sign-out, and stepper navigation.',
+      'Designed user dashboards with offers, deposits, withdrawals, and stock management.',
+      'Added product variations, buying/selling, referral tracking, and profile updates.',
+      'Integrated homepage slider and optimized checkout for smooth user interactions.',
     ],
-    bannerUrl: walkingHeroesApp,
-    // bannerUrl: "/src/assets/images/project-banners/walking-heroes-merchant.png",
+    bannerUrl: dlcStockMartBanner,
+    // bannerUrl: "/src/assets/images/project-banners/dlc-martbd.png",
     links: {
       github: null,
-      android: 'https://play.google.com/store/apps/details?id=com.walkingheroes.merchant&pcampaignid=web_share',
-      ios: 'https://apps.apple.com/us/app/walking-heroes-merchant-app/id6761868723',
+      android: 'https://play.google.com/store/apps/details?id=com.linkuptechbd.dlcmart&pcampaignid=web_share',
+      ios: null,
     },
     tags: [
       'Dart',
       'Flutter',
-      'Riverpod',
-      'QR Scanner',
-      'Token Management',
+      'MVC',
+      'Provider',
+      'REST API',
       'Responsive Design',
       'Play Store Deployment',
-      'App Store Deployment',
+      'Git & GitHub',
     ],
   },
   {
@@ -194,87 +220,32 @@ export const projectData = [
       'Play Store Deployment',
     ],
   },
-
-  // {
-  //   title: 'Boyia Currency',
-
-  //   bullets: [
-  //     'Educational Flutter app for students aged 12–17 using virtual Student Currency.',
-  //     'Enabled secure send & receive of student currency between users.',
-  //     'Implemented student-focused product purchases via virtual currency.',
-  //     'Used Riverpod for efficient and scalable state management.',
-  //     'Applied strong token-based security & session management.',
-  //   ],
-  //   bannerUrl:  flutterBanner,
-  //   //bannerUrl: "/src/assets/images/project-banners/boyia-currency.png",
-  //   links: {
-  //     github: null,
-  //     android: 'https://play.google.com/store/apps/details?id=com.boyia.boyiaapp&hl=en',
-  //     ios: null,
-  //   },
-  //   tags: [
-  //     'Dart',
-  //     'Flutter',
-  //     'Riverpod',
-  //     'State Management',
-  //     'Responsive Design',
-  //     'Token Management',
-  //     'Play Store Deployment',
-  //   ],
-  // },
   {
-    title: 'Coyoote',
+    title: 'Walking Heroes Merchant App',
 
     bullets: [
-      'Social media–style math learning platform for students and teachers.',
-      'Implemented class-based & global feed with posts, comments, likes, and interactions.',
-      'Built real-time messaging and teacher–student interactive class system.',
-      'Developed gamification features including daily challenges, points & leaderboard.',
-      'Integrated AI-powered Math Tutor for step-by-step problem solving.',
+      'Enables merchants to manage and validate digital vouchers.',
+      'Allows instant QR code scanning for secure voucher redemption.',
+      'Uses company-based access with unique keys for employee login.',
+      'Tracks real-time voucher transactions and redemption history.',
+      'Built with Flutter and Riverpod for scalable state management.',
     ],
-    bannerUrl: coyooteAppBanner,
-    // bannerUrl: "/src/assets/images/project-banners/coyoote.png",
+    bannerUrl: walkingHeroesApp,
+    // bannerUrl: "/src/assets/images/project-banners/walking-heroes-merchant.png",
     links: {
       github: null,
-      android: 'https://play.google.com/store/apps/details?id=com.coyoote.app&pcampaignid=web_share',
-      ios: "https://apps.apple.com/us/app/coyoote/id6765964373",
+      android: 'https://play.google.com/store/apps/details?id=com.walkingheroes.merchant&pcampaignid=web_share',
+      ios: 'https://apps.apple.com/us/app/walking-heroes-merchant-app/id6761868723',
     },
     tags: [
       'Dart',
       'Flutter',
-      'Provider',
-      'Real-time Messaging',
-      'AI Integration',
+      'Riverpod',
+      'QR Scanner',
+      'Token Management',
       'Responsive Design',
       'Play Store Deployment',
       'App Store Deployment',
-    ],
-  },
-  {
-    title: 'DLC MARTBD PLC',
-
-    bullets: [
-      'Implemented authentication, sign-out, and stepper navigation.',
-      'Designed user dashboards with offers, deposits, withdrawals, and stock management.',
-      'Added product variations, buying/selling, referral tracking, and profile updates.',
-      'Integrated homepage slider and optimized checkout for smooth user interactions.',
-    ],
-    bannerUrl: dlcStockMartBanner,
-    // bannerUrl: "/src/assets/images/project-banners/dlc-martbd.png",
-    links: {
-      github: null,
-      android: 'https://play.google.com/store/apps/details?id=com.linkuptechbd.dlcmart&pcampaignid=web_share',
-      ios: null,
-    },
-    tags: [
-      'Dart',
-      'Flutter',
-      'MVC',
-      'Provider',
-      'REST API',
-      'Responsive Design',
-      'Play Store Deployment',
-      'Git & GitHub',
     ],
   },
 ];

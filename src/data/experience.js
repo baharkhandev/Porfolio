@@ -24,7 +24,7 @@ export const experience = [
   },
   {
     title: "Junior Flutter Developer",
-    company: "Join Venture AI",
+    company: "Visual Doer",
     period: "September 2025 – Present",
     bullets: [
       "Currently working on Flutter applications with clean architecture principles.",
