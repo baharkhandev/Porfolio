@@ -1,4 +1,4 @@
-import { SiDart, SiFlutter, SiFirebase, SiSocketdotio, SiAppstore, SiGoogleplay, SiStripe, SiGithub } from "react-icons/si";
+import { SiDart, SiFlutter, SiFirebase, SiSocketdotio, SiAppstore, SiGoogleplay, SiStripe, SiGithub, SiNextdotjs, SiPython, SiDjango, SiPostman, SiAndroidstudio, SiVisualstudiocode } from "react-icons/si";
 import { FaCubes, FaLayerGroup, FaCube, FaProjectDiagram, FaRoute, FaCreditCard } from "react-icons/fa";
 import { MdApi, MdMessage, MdNotificationsActive, MdSpeed, MdDevices, MdSecurity } from "react-icons/md";
 import { IoWater } from "react-icons/io5";
@@ -42,19 +42,31 @@ export const skills = [
     ],
   },
   {
+    title: 'Web & Backend (AI-assisted)',
+    items: [
+      { name: 'Next.js', icon: SiNextdotjs, color: '' },
+      { name: 'Python', icon: SiPython, color: '#3776AB' },
+      { name: 'Django', icon: SiDjango, color: '#44B78B' },
+    ],
+  },
+  {
     title: 'Deployment & Integrations',
     items: [
       { name: 'App Store Deployment', icon: SiAppstore, color: '#0f8ce6' },
       { name: 'Play Store Deployment', icon: SiGoogleplay, color: '#41cc00' },
       { name: 'Stripe Payment', icon: SiStripe, color: '#635bff' },
-      { name: 'SSLCOMMERZ Integration', icon: FaCreditCard, color: '' },
-      { name: 'Push Notifications', icon: MdNotificationsActive, color: '#fdcb6e' },
+      { name: 'SSLCommerz Integration', icon: FaCreditCard, color: '' },
+      { name: 'bKash / Nagad', icon: FaCreditCard, color: '#e2136e' },
+      { name: 'Push Notifications (FCM)', icon: MdNotificationsActive, color: '#fdcb6e' },
     ],
   },
   {
     title: 'Tools & Design',
     items: [
       { name: 'Git & GitHub', icon: SiGithub, color: '' },
+      { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
+      { name: 'Android Studio', icon: SiAndroidstudio, color: '#3DDC84' },
+      { name: 'VS Code', icon: SiVisualstudiocode, color: '#007ACC' },
       { name: 'Responsive Design', icon: MdDevices, color: '#00cec9' },
     ],
   },

@@ -4,7 +4,7 @@
     name: "Bahar Khan",
     titles: ["Flutter Developer"],
     bio: [
-      "Proficient and detail-oriented Flutter developer skilled in building responsive, scalable, and visually appealing mobile applications using Dart and modern frameworks. Committed to leveraging cutting-edge technologies and best practices to deliver seamless cross-platform solutions with exceptional user experiences. I learn every day, and if given the opportunity to learn, I can even climb mountains.",
+      "Flutter developer with hands-on experience shipping cross-platform Android and iOS apps to the Play Store and App Store. Skilled in Riverpod, Provider, GetX and BLoC state management, REST API integration, Firebase, real-time messaging and payment gateways. Understands full e-commerce and booking workflows (catalog, orders, suppliers, payments) and uses AI-assisted development to deliver web components alongside mobile apps.",
     ],
     image: baharPic,
     social: {

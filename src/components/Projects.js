@@ -101,12 +101,18 @@ const Projects = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
               >
-                <img 
-                  src={proj.bannerUrl} 
-                  alt={proj.title}
-                  className="w-full h-full object-fill transition-transform duration-500 group-hover:scale-110"
-                  loading="lazy"
-                />
+                {proj.bannerUrl ? (
+                  <img 
+                    src={proj.bannerUrl} 
+                    alt={proj.title}
+                    className="w-full h-full object-fill transition-transform duration-500 group-hover:scale-110"
+                    loading="lazy"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-primary/20 via-purple-500/20 to-pink-500/20">
+                    <span className="text-2xl font-bold tracking-tight text-foreground/80">{proj.title}</span>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </motion.div>
 
@@ -120,6 +126,9 @@ const Projects = () => {
                     >
                       {proj.title}
                     </motion.h3>
+                    {proj.subtitle && (
+                      <p className="mt-1.5 text-xs text-muted-foreground">{proj.subtitle}</p>
+                    )}
                     {proj.period && (
                       <p className="mt-1.5 text-xs text-muted-foreground">
                         <strong>Period:</strong> {proj.period}
@@ -141,18 +150,25 @@ const Projects = () => {
                       <Dialog.Overlay className="fixed inset-0 bg-black/60 backdrop-blur-sm" />
                       <Dialog.Content className="fixed left-1/2 top-1/2 w-[90vw] max-w-2xl -translate-x-1/2 -translate-y-1/2 rounded-xl border border-border/50 bg-card/95 backdrop-blur-md p-6 shadow-2xl focus:outline-none max-h-[90vh] overflow-y-auto">
                         {/* Modal Banner Image */}
-                        <div className="mb-4 -mx-6 -mt-6">
-                          <img 
-                            src={proj.bannerUrl} 
-                            alt={proj.title}
-                            className="w-full h-60 object-fill rounded-t-xl"
-                            loading="lazy"
-                          />
-                        </div>
+                        {proj.bannerUrl && (
+                          <div className="mb-4 -mx-6 -mt-6">
+                            <img 
+                              src={proj.bannerUrl} 
+                              alt={proj.title}
+                              className="w-full h-60 object-fill rounded-t-xl"
+                              loading="lazy"
+                            />
+                          </div>
+                        )}
 
                         <Dialog.Title className="text-lg font-semibold bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent">
                           {proj.title}
                         </Dialog.Title>
+                        {proj.subtitle && (
+                          <Dialog.Description className="text-sm text-muted-foreground mt-1">
+                            {proj.subtitle}
+                          </Dialog.Description>
+                        )}
                         {proj.period && (
                           <Dialog.Description className="text-sm text-muted-foreground mt-1">
                             {proj.period}

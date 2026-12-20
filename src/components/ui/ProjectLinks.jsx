@@ -1,9 +1,49 @@
 // Helper to render project link buttons/icons for GitHub, Android, iOS
 import React from 'react';
-import { FaGithub, FaAndroid, FaApple } from 'react-icons/fa';
+import { FaGithub, FaAndroid, FaApple, FaGlobe, FaUserShield, FaKey } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 
 const linkMeta = [
+  {
+    key: 'website',
+    icon: FaGlobe,
+    label: 'Website',
+    color: 'from-blue-500 to-indigo-600',
+    hoverColor: 'hover:from-blue-600 hover:to-indigo-700',
+    textColor: 'text-foreground',
+  },
+  {
+    key: 'admin',
+    icon: FaUserShield,
+    label: 'Admin',
+    color: 'from-purple-500 to-fuchsia-600',
+    hoverColor: 'hover:from-purple-600 hover:to-fuchsia-700',
+    textColor: 'text-foreground',
+  },
+  {
+    key: 'supplier',
+    icon: FaGlobe,
+    label: 'Supplier Portal',
+    color: 'from-cyan-500 to-teal-600',
+    hoverColor: 'hover:from-cyan-600 hover:to-teal-700',
+    textColor: 'text-foreground',
+  },
+  {
+    key: 'supplierAndroid',
+    icon: FaAndroid,
+    label: 'Supplier App',
+    color: 'from-green-500 to-emerald-600',
+    hoverColor: 'hover:from-green-600 hover:to-emerald-700',
+    textColor: 'text-foreground',
+  },
+  {
+    key: 'demo',
+    icon: FaKey,
+    label: 'Demo Login',
+    color: 'from-amber-400 to-orange-500',
+    hoverColor: 'hover:from-amber-500 hover:to-orange-600',
+    textColor: 'text-gray-900',
+  },
   {
     key: 'github',
     icon: FaGithub,
@@ -33,7 +73,7 @@ const linkMeta = [
 export function ProjectLinks({ links, size = 'md', className = '' }) {
   if (!links) return null;
   return (
-    <div className={`flex gap-3 ${size === 'sm' ? 'mt-2' : 'mt-4'} ${className}`}>
+    <div className={`flex flex-wrap gap-3 ${size === 'sm' ? 'mt-2' : 'mt-4'} ${className}`}>
       {linkMeta.map(({ key, icon: Icon, label, color, hoverColor, textColor }) => {
         const url = links[key];
         if (!url) return null;
